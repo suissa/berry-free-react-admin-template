@@ -44,7 +44,7 @@
   "devDependencies": {
     "@babel/core": "^7.21.3",
     "@babel/eslint-parser": "^7.21.3",
-    "@remix-run/dev": "^1.13.0",
+    "@remix-run/dev": "^1.19.3",
     "@remix-run/eslint-config": "^1.13.0",
     "@types/react": "^18.0.25",
     "@types/react-dom": "^18.0.8",
